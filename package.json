@@ -1,6 +1,6 @@
 {
   "name": "@webship-js/uikit-steps",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Cucumber step definitions for the components of any site built on UIkit 3, a plugin for webship-js (Playwright and Cucumber): dialogs, side panels, drop-down menus and drops, accordions and toggled blocks, tabs and switchers, the navigation bar with its toggle on a narrow screen, alerts, notifications, tooltips, slideshows, sliders, the lightbox, sticky elements, filters, form states, pagination, breadcrumbs, badges, spinners and progress bars, each step waiting on the component's own events and states, never on a fixed time.",
   "main": "tests/step-definitions/uikit-helpers.js",
   "files": [
