@@ -2,6 +2,10 @@
 
 # uikit-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/uikit-steps) · [GitHub](https://github.com/webship/uikit-steps) · [Issues](https://github.com/webship/uikit-steps/issues) · [Releases](https://github.com/webship/uikit-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/uikit-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 Cucumber step definitions for the components of any site built on UIkit, for
 [webship-js](https://webship.co/docs/webship-js/2.0.x), a BDD browser automation harness built on Playwright and
 Cucumber-js.
@@ -195,8 +199,12 @@ lazy loading of images.
 ## Install
 
 ```bash
-npm install --save-dev @webship-js/uikit-steps
+npm install --save-dev webship-js @webship-js/uikit-steps
 ```
+
+Then add its steps to `cucumber.js`, after those of webship-js, as in [From nothing to a green run](#from-nothing-to-a-green-run).
+
+In the [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x) (container-based, DDEV by default), the [`@webship.co/workspace-uikit`](https://webship.co/docs/webship-workspace/1.0.x/plugins/uikit) plugin builds a site and wires this pack into its tests: see [its Install section](https://github.com/webship/workspace-uikit#install).
 
 ## Quick start
 
@@ -229,6 +237,10 @@ Feature: The account menu
 ```
 
 Run `npx cucumber-js --dry-run` once: it reports any undefined or ambiguous step before a browser opens.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
 
 ## Test users
 
