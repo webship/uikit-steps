@@ -12,6 +12,14 @@
 
 use Drupal\menu_link_content\Entity\MenuLinkContent;
 use Drupal\node\Entity\Node;
+use Drupal\views\Entity\View;
+use Symfony\Component\Yaml\Yaml;
+
+// The front page (/node) and its pager. Drupal 11.5 no longer installs the front page
+// view, so the site gets the one Drupal had up to 11.4 when it has none.
+if (!View::load('frontpage')) {
+  View::create(Yaml::parseFile(__DIR__ . '/views.view.frontpage.yml'))->save();
+}
 
 $storage = \Drupal::entityTypeManager()->getStorage('node');
 
