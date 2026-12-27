@@ -1,0 +1,10 @@
+{
+  "css": {
+    "modal": ".uk-modal.uk-open",
+    "modal dialog": ".uk-modal.uk-open .uk-modal-dialog",
+    "modal title": ".uk-modal.uk-open .uk-modal-title",
+    "modal body": ".uk-modal.uk-open .uk-modal-body",
+    "modal close button": ".uk-modal.uk-open .uk-modal-close-default, .uk-modal.uk-open .uk-modal-close-outside, .uk-modal.uk-open .uk-modal-close-full, .uk-modal.uk-open .uk-modal-close"
+  },
+  "xpath": {}
+}

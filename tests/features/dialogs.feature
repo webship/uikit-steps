@@ -16,6 +16,13 @@ Feature: Dialogs
     Then the "Newsletter" dialog should not be shown
     And no dialog should be shown
 
+  Scenario: webship-js's own modal steps see the open dialog only
+    When I open the "Newsletter" dialog
+    Then I should see a modal dialog
+    And I should see "Get the news of the month in your mailbox" in the modal
+    When I close the modal
+    Then I should not see a modal dialog
+
   Scenario: A dialog opened by another step is waited for, and its button closes it
     When I press "Subscribe to the newsletter"
     Then the "Newsletter" dialog should be shown
