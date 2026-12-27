@@ -42,7 +42,7 @@ ddev start -y < /dev/null
 if [ ! -f composer.json ]; then
   ddev composer create-project drupal/recommended-project:^11.4 --no-interaction < /dev/null
 fi
-ddev composer require drush/drush drupal/ui_suite_uikit --no-interaction < /dev/null
+ddev composer require "drush/drush:^13" drupal/ui_suite_uikit --no-interaction < /dev/null
 
 if ! ddev drush status --field=bootstrap < /dev/null 2>/dev/null | grep -q Successful; then
   ddev drush site:install standard --site-name="Components site" --account-name=admin \
