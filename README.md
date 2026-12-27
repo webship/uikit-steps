@@ -325,6 +325,16 @@ What the framework does that a test must wait past, found by recording its event
   can be gone before `should be shown` looks. Assert that it hides by itself (`Then the "..." notification should
   hide by itself`), or give it a longer `timeout`.
 
+## Named selectors
+
+The pack ships a selector preset, `tests/selectors/uikit.json`, merged into webship-js's selector registry before each
+scenario. It never overrides a name the project's own `worldParameters.selectors` defines.
+
+| Name | Selector | What it is for |
+| --- | --- | --- |
+| `modal` | `.uk-modal.uk-open` | webship-js's own modal steps (`Then I should not see a modal dialog`, `When I close the modal`): a UIkit modal stays in the page while it fades out and after it closes, so only the open one counts. |
+| `modal dialog`, `modal title`, `modal body`, `modal close button` | inside `.uk-modal.uk-open` | The parts of the open modal, for steps that take a named selector. |
+
 ## Steps
 
 One example of each step; the JSDoc block above each definition holds five or more.

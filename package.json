@@ -5,6 +5,7 @@
   "main": "tests/step-definitions/uikit-helpers.js",
   "files": [
     "tests/step-definitions/",
+    "tests/selectors/",
     "tests/features/",
     "demo-site/",
     "README.md",
